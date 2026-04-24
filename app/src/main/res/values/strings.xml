@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Noteify</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="new_note">New Note</string>
+</resources>
